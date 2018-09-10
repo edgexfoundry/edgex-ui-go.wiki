@@ -8,7 +8,7 @@
 * `make build`
 
 ## 运行
-make run
+`make run`
 
 ## 工程结构简介
 
